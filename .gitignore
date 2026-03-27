@@ -45,3 +45,5 @@ Thumbs.db
 Homestead.json
 Homestead.yaml
 auth.json
+
+/public/build
