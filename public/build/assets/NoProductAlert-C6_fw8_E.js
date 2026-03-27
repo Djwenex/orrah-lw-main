@@ -1,0 +1,1 @@
+import{j as r}from"./app-Cq1MCM7V.js";const e=()=>r.jsxs("div",{className:"alert alert-warning alrt__warning",children:[r.jsx("h4",{children:"Pas de produits"}),r.jsx("p",{children:"Pas encore d'articles ou produits ajouté à votre entrepot."})]});export{e as default};

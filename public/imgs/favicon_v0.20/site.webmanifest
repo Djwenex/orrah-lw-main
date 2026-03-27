@@ -1,0 +1,38 @@
+
+
+{
+    "name": "ORRAH ADMIN",
+    "short_name": "ORRAH ADMIN",
+    "description": "Agence de presse en ligne. Votre garantie d'accès l'information",
+    "orientation": "portrait",
+
+    "theme_color": "#f7a50f",
+    "background_color": "#f7a50f",
+    "start_url": "https://admin.orrah.org",
+    "display": "standalone",
+
+    "icons": [
+        {
+            "src": "/imgs/favicon_v0.20/favicon-32x32.png?v=1",
+            "sizes": "32x32",
+            "type": "image/png"
+        },
+        {
+            "src": "/imgs/favicon_v0.20/android-chrome-192x192.png?v=1",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "/imgs/favicon_v0.20/android-chrome-192x192.png?v=1",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "/imgs/favicon_v0.20/android-chrome-512x512.png?v=1",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+
+}

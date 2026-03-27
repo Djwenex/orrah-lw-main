@@ -1,0 +1,19 @@
+.__slug{
+    opacity: .4 !important;
+}
+
+
+.rub__form-btn{
+    margin-top: 10px;
+}
+
+thead th{
+    /* text-transform: uppercase; */
+    font-weight: 900;
+    /* font-size: 1.1em; */
+
+}
+
+tbody{
+    /* font-size: 1.1em; */
+}

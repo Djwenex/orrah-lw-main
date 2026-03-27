@@ -1,0 +1,1 @@
+import{r as e,j as s}from"./app-Cq1MCM7V.js";import{v as a}from"./Helpers-Do2iv3s4.js";import{ModeLargeurContext as n}from"./Main-DsKDzEvh.js";const d=({children:r,...t})=>{const o=e.useContext(n);return s.jsx("div",{...t,className:`${o?a(o):"container-fluid"}`,children:r})};export{d as C};
